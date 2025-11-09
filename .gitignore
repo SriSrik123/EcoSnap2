@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+.local
+# Environment variables (contains secrets)
+.env
+.env.local
+.env.*.local
+.md
+.localattached_assets/greenview-53f3d-*.json
